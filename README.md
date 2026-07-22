@@ -6,9 +6,7 @@ Portfolio profesional orientado a oportunidades en análisis de datos, Business 
 
 ## Demo
 
-La URL pública se agregará después del primer despliegue en Vercel.
-
-- Portfolio: pendiente de despliegue
+- Portfolio: [portfolio-emmanuel-jaime.vercel.app](https://portfolio-emmanuel-jaime.vercel.app)
 - GitHub: [github.com/emmanuel-jaime](https://github.com/emmanuel-jaime)
 - LinkedIn: [Enrique Emmanuel Jaime](https://www.linkedin.com/in/enrique-emmanuel-jaime/)
 - Correo: [emmanuel.jaime.dev@gmail.com](mailto:emmanuel.jaime.dev@gmail.com)
@@ -139,11 +137,9 @@ El sitio incluye botones oficiales de compartir; no realiza scraping ni almacena
 
 ## Personalización pendiente
 
-- Reemplazar el placeholder de CV por `public/cv/enrique-emmanuel-jaime-cv.pdf` y activar el botón.
 - Agregar capturas reales de los proyectos.
 - Conectar demos y repositorios que todavía no son públicos.
 - Reemplazar el favicon por la identidad definitiva si se desea.
-- Completar la URL pública luego del despliegue.
 - Incorporar una foto solo si aporta al relato profesional; el diseño funciona sin ella.
 
 ## Roadmap

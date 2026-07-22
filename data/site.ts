@@ -9,7 +9,10 @@ export const siteConfig = {
   email: "emmanuel.jaime.dev@gmail.com",
   github: "https://github.com/emmanuel-jaime",
   linkedin: "https://www.linkedin.com/in/enrique-emmanuel-jaime/",
-  baseUrl: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  baseUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    "https://portfolio-emmanuel-jaime.vercel.app",
+  cvUrl: "/cv/enrique-emmanuel-jaime-cv.pdf",
   githubUsername: "emmanuel-jaime",
   featuredRepositories: ["portfolio-emmanuel-jaime", "stockflow-comercios"],
 } as const;

@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, FileClock, Github, Linkedin, Mail, MapPin, Sparkles } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { siteConfig } from "@/data/site";
 
@@ -14,7 +14,7 @@ export function Hero() {
           <div className="hero-actions">
             <Link className="button button-primary" href="/#proyectos">Ver proyectos <ArrowDownRight size={18} /></Link>
             <Link className="button button-secondary" href="/#contacto">Contactarme <ArrowUpRight size={18} /></Link>
-            <span className="button button-disabled" aria-label="CV próximamente"><FileClock size={18} /> CV próximamente</span>
+            <a className="button button-secondary" href={siteConfig.cvUrl} download="Enrique-Emmanuel-Jaime-CV.pdf"><Download size={18} /> Descargar CV</a>
           </div>
           <div className="social-row" aria-label="Enlaces profesionales">
             <a href={siteConfig.github} target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>
